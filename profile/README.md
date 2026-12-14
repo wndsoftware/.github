@@ -1,21 +1,26 @@
 # WND Software
 
-WND Software makes **WND Terminal**, a terminal emulator for IBM Z mainframes (3270/TN3270E), IBM i and AS/400 (5250), and UNIX hosts (VT).
+WND Software develops **[WND Terminal](https://wndsoftware.com/product)**, a cross-platform enterprise terminal emulator for **IBM Z mainframes (3270 / TN3270E)**, **IBM i and AS/400 (5250 / TN5250)**, **UNIX and Linux hosts (VT100-VT525 / SSH)**, Unisys, HP 3000, HPE NonStop 6530, and airline ALC.
 
-WND Terminal runs on Windows, native macOS and Linux. Browser access uses a gateway hosted by the customer. Teams can import existing sessions, keyboard maps and supported legacy macros, manage configuration centrally, and use spreadsheet and optional AI tools alongside their host applications.
+WND Terminal runs natively on Windows, macOS (Apple Silicon and Intel), and Linux, and in the browser through customer-hosted **[WND Gateway](https://wndsoftware.com/browser)**. Teams can deploy NIST FIPS 203 ML-KEM **[Post-Quantum Encryption](https://wndsoftware.com/post-quantum)** with zero z/OS or IBM i host changes or IPLs, import existing sessions, keyboard maps, and legacy macros, and use spreadsheet and IT-governed AI tools (**[Ask WND](https://wndsoftware.com/ask-wnd)** and **[Explain this screen](https://wndsoftware.com/explain-this-screen)**) alongside their host applications.
 
-## Product and technical resources
+## Public Releases & Package Managers
 
-- [WND Terminal overview](https://wndsoftware.com/product)
-- [Supported systems and terminal profiles](https://wndsoftware.com/supported-systems)
-- [Documentation and installation guides](https://wndsoftware.com/docs/)
-- [Mainframe error-code reference](https://wndsoftware.com/mainframe-errors/)
-- [Try WND Terminal](https://wndsoftware.com/try)
-- [Commercial pricing](https://wndsoftware.com/pricing)
-- [Contact WND Software](https://wndsoftware.com/contact)
+- **Desktop Installers & SHA-256 Checksums:** [`wndsoftware/terminal-releases`](https://github.com/wndsoftware/terminal-releases/releases/latest) (Windows `.msi` / `.exe`, macOS `.dmg`, Linux `.deb` / `.rpm`)
+- **Homebrew Tap (macOS):** [`wndsoftware/homebrew-tap`](https://github.com/wndsoftware/homebrew-tap) (`brew install --cask wndsoftware/tap/wnd-terminal`)
+- **Windows Package Manager (Winget):** `WNDSoftware.WNDTerminal` ([`microsoft/winget-pkgs#503625`](https://github.com/microsoft/winget-pkgs/pull/503625))
+- **WND Gateway Server Releases:** [`wndsoftware/gateway-releases`](https://github.com/wndsoftware/gateway-releases)
 
-## About the company
+## Product & Technical Resources
 
-WND Software LLC is based in Austin, Texas, USA. WND stands for **We're Not Difficult**.
+- [WND Terminal Overview](https://wndsoftware.com/product) | [3270 Terminal Emulator](https://wndsoftware.com/3270-terminal-emulator) | [IBM i 5250 Emulator](https://wndsoftware.com/ibm-i)
+- [Post-Quantum Mainframe Encryption](https://wndsoftware.com/post-quantum) | [CSO Security Review Packet & SBOM](https://wndsoftware.com/security-review)
+- [Supported Systems & Terminal Profiles](https://wndsoftware.com/supported-systems) | [Best Terminal Emulation Software](https://wndsoftware.com/best-terminal-emulation-software)
+- [Documentation & Installation Guides](https://wndsoftware.com/docs/) | [Mainframe Error-Code Reference](https://wndsoftware.com/mainframe-errors/)
+- [Start a Free 30-Day Trial](https://wndsoftware.com/try-full-version) | [Volume Pricing ($62 down to $10.75/user/yr)](https://wndsoftware.com/pricing) | [Switching Guide](https://wndsoftware.com/switch)
 
-This repository contains the public organization profile. WND Terminal is proprietary commercial software; this profile does not distribute its source code or grant a software license.
+## About WND Software LLC
+
+WND Software LLC is based in Austin, Texas, USA (`5900 Balcones Dr, STE 100, Austin, TX 78731`). Founded by [Albert Joseph](https://wndsoftware.com/authors/albert-joseph), CEO & Founder. WND stands for **We're Not Difficult**.
+
+This repository contains the public organization profile. WND Terminal and WND Gateway are proprietary commercial software; these public repositories distribute signed release binaries, checksums, and package manifests rather than product source code.
