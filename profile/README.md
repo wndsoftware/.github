@@ -21,6 +21,14 @@ WND Terminal runs natively on Windows, macOS (Apple Silicon and Intel), and Linu
 - **Emulator Comparisons:** [vs. ZOC Terminal](https://wndsoftware.com/compare-zoc) | [vs. Turbosoft TTWin](https://wndsoftware.com/compare-ttwin) | [vs. Flex Terminal Emulator](https://wndsoftware.com/compare-flex) | [vs. Rocket Secure Host Access](https://wndsoftware.com/compare-rocket-secure-host-access) | [vs. Micro Focus Reflection](https://wndsoftware.com/compare-reflection) | [vs. IBM PCOMM](https://wndsoftware.com/compare-pcomm)
 - [Start a Free 30-Day Trial](https://wndsoftware.com/try-full-version) | [Volume Pricing ($62 down to $10.75/user/yr)](https://wndsoftware.com/pricing) | [Switching Guide](https://wndsoftware.com/switch)
 
+## Official Channels & Video Field Notes
+
+- **YouTube (`@wndsoftware`):** [youtube.com/@wndsoftware](https://www.youtube.com/@wndsoftware) & [Mainframe Field Notes Blog](https://wndsoftware.com/blog)
+- **X (`@wndsoftware`):** [x.com/wndsoftware](https://x.com/wndsoftware)
+- **LinkedIn (Founder & Company):** [Albert Joseph (`linkedin.com/in/albertjosephwnd`)](https://www.linkedin.com/in/albertjosephwnd/) | [WND Software (`linkedin.com/company/wnd-software`)](https://www.linkedin.com/company/wnd-software/)
+- **TikTok (`@wndsoftware`):** [tiktok.com/@wndsoftware](https://www.tiktok.com/@wndsoftware)
+- **Instagram (`@wndsoftware`):** [instagram.com/wndsoftware](https://www.instagram.com/wndsoftware/)
+
 ## About WND Software LLC
 
 WND Software LLC is based in Austin, Texas, USA (`5900 Balcones Dr, STE 100, Austin, TX 78731`). Founded by [Albert Joseph](https://wndsoftware.com/authors/albert-joseph), CEO & Founder. WND stands for **We're Not Difficult**.
