@@ -6,9 +6,10 @@ WND Terminal runs natively on Windows, macOS (Apple Silicon and Intel), and Linu
 
 ## Public Releases & Package Managers
 
+- **Open Technical Specifications & Checksums (`github.io`):** [`https://wndsoftware.github.io/`](https://wndsoftware.github.io/) ([Post-Quantum TN3270E Spec](https://wndsoftware.github.io/post-quantum-tn3270e/) | [Emulator Migration Matrix](https://wndsoftware.github.io/legacy-emulator-migration/) | [macOS & Linux Clients](https://wndsoftware.github.io/macos-linux-mainframe-client/))
 - **Desktop Installers & SHA-256 Checksums:** [`wndsoftware/terminal-releases`](https://github.com/wndsoftware/terminal-releases/releases/latest) (Windows `.msi` / `.exe`, macOS `.dmg`, Linux `.deb` / `.rpm`)
 - **Homebrew Tap (macOS):** [`wndsoftware/homebrew-tap`](https://github.com/wndsoftware/homebrew-tap) (`brew install --cask wndsoftware/tap/wnd-terminal`)
-- **Windows Package Manager (Winget):** `WNDSoftware.WNDTerminal` ([`microsoft/winget-pkgs#503625`](https://github.com/microsoft/winget-pkgs/pull/503625))
+- **Windows Package Manager (Winget):** `WNDSoftware.WNDTerminal` ([`microsoft/winget-pkgs#506765`](https://github.com/microsoft/winget-pkgs/pull/506765))
 - **WND Gateway Server Releases:** [`wndsoftware/gateway-releases`](https://github.com/wndsoftware/gateway-releases)
 
 ## Product & Technical Resources
@@ -17,6 +18,7 @@ WND Terminal runs natively on Windows, macOS (Apple Silicon and Intel), and Linu
 - [Post-Quantum Mainframe Encryption](https://wndsoftware.com/post-quantum) | [CSO Security Review Packet & SBOM](https://wndsoftware.com/security-review)
 - [Supported Systems & Terminal Profiles](https://wndsoftware.com/supported-systems) | [Best Terminal Emulation Software](https://wndsoftware.com/best-terminal-emulation-software)
 - [Documentation & Installation Guides](https://wndsoftware.com/docs/) | [Mainframe Error-Code Reference](https://wndsoftware.com/mainframe-errors/)
+- **Emulator Comparisons:** [vs. ZOC Terminal](https://wndsoftware.com/compare-zoc) | [vs. Turbosoft TTWin](https://wndsoftware.com/compare-ttwin) | [vs. Flex Terminal Emulator](https://wndsoftware.com/compare-flex) | [vs. Rocket Secure Host Access](https://wndsoftware.com/compare-rocket-secure-host-access) | [vs. Micro Focus Reflection](https://wndsoftware.com/compare-reflection) | [vs. IBM PCOMM](https://wndsoftware.com/compare-pcomm)
 - [Start a Free 30-Day Trial](https://wndsoftware.com/try-full-version) | [Volume Pricing ($62 down to $10.75/user/yr)](https://wndsoftware.com/pricing) | [Switching Guide](https://wndsoftware.com/switch)
 
 ## About WND Software LLC
