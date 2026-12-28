@@ -24,7 +24,6 @@ WND Terminal runs natively on Windows, macOS (Apple Silicon and Intel), and Linu
 ## Official Channels & Video Field Notes
 
 - **YouTube (`@wndsoftware`):** [youtube.com/@wndsoftware](https://www.youtube.com/@wndsoftware) & [Mainframe Field Notes Blog](https://wndsoftware.com/blog)
-- **X (`@wndsoftware`):** [x.com/wndsoftware](https://x.com/wndsoftware)
 - **LinkedIn (Founder & Company):** [Albert Joseph (`linkedin.com/in/albertjosephwnd`)](https://www.linkedin.com/in/albertjosephwnd/) | [WND Software (`linkedin.com/company/wnd-software`)](https://www.linkedin.com/company/wnd-software/)
 - **TikTok (`@wndsoftware`):** [tiktok.com/@wndsoftware](https://www.tiktok.com/@wndsoftware)
 - **Instagram (`@wndsoftware`):** [instagram.com/wndsoftware](https://www.instagram.com/wndsoftware/)
